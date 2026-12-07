@@ -31,8 +31,8 @@
     "C33"
   ],
   "date_published": "2026-11-18",
-  "date_modified": "2026-11-24",
-  "url": "https://www.ofce.fr/wp/2026/14/v0/",
+  "date_modified": "2026-12-07",
+  "url": "https://www.ofce.fr/wp/2026/14/",
   "pdf": "https://www.ofce.fr/wp/2026/14/v0/OFCEWP2026-14.pdf",
   "repo": "https://github.com/OFCE/wp-cg-retraites/",
   "auto_update": true,
@@ -42,5 +42,5 @@
   "stage": false,
   "pdf-path": "wp/2026/14/v0/OFCEWP2026-14.pdf",
   "source-repo": "OFCE/wp-cg-retraites",
-  "ofceweb-version": "1.0.6"
+  "ofceweb-version": "1.1.1"
 }
