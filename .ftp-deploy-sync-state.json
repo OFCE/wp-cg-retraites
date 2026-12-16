@@ -1,13 +1,19 @@
 {
     "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
     "version": "1.0.0",
-    "generatedTime": 1796122580288,
+    "generatedTime": 1795018588244,
     "data": [
         {
             "type": "file",
             "name": ".ftp-deploy-sync-state.json",
-            "size": 35152,
-            "hash": "40532da8fd6673ae72846f3dc6af88c3613c9f0cc8ec7018b17f445edfd54adc"
+            "size": 35370,
+            "hash": "62eb7e53f93a1aa614cb9200e88d0ab6256190a377b02570d8496d32c8a95a1b"
+        },
+        {
+            "type": "file",
+            "name": "OFCEWP2026-14.pdf",
+            "size": 3518050,
+            "hash": "c4685077e36a2f123d97f59b893f1141e5c027b159d811b09bbb543324ec1759"
         },
         {
             "type": "file",
@@ -77,15 +83,15 @@
         },
         {
             "type": "file",
-            "name": "figures/Age_GGDebt_GDP_RotB1k.png",
-            "size": 56204,
-            "hash": "1b6867d57296818363493474fc74b378b0985d8178f429ecfa4fe4156e790c06"
-        },
-        {
-            "type": "file",
             "name": "figures/Age_CGExp_GDP_RotB1k.png",
             "size": 58211,
             "hash": "ce0b9c4d53804a52e225c08db3cee6e4a05815aaef0c33ce38fab13bc15f6e92"
+        },
+        {
+            "type": "file",
+            "name": "figures/Age_GGDebt_GDP_RotB1k.png",
+            "size": 56204,
+            "hash": "1b6867d57296818363493474fc74b378b0985d8178f429ecfa4fe4156e790c06"
         },
         {
             "type": "file",
@@ -101,12 +107,6 @@
         },
         {
             "type": "file",
-            "name": "figures/Age_exports_GDP_RotB1k.png",
-            "size": 55846,
-            "hash": "ad4ba450e23579c102944d90d916b48c2bb85fcb66d47ddb0c81cfe08de97707"
-        },
-        {
-            "type": "file",
             "name": "figures/Age_cons_GDP_RotB1k.png",
             "size": 54936,
             "hash": "bac58c4e05e9db211ccf545324f1da866c1983df2c7f7c2dea000ebf779473bd"
@@ -116,6 +116,12 @@
             "name": "figures/Age_GrossSavings_GDP_RotB1k.png",
             "size": 55514,
             "hash": "9cd7497701b3cbd517f93a1b38809e62af5ea29d507a358ca112488e6f11959e"
+        },
+        {
+            "type": "file",
+            "name": "figures/Age_exports_GDP_RotB1k.png",
+            "size": 55846,
+            "hash": "ad4ba450e23579c102944d90d916b48c2bb85fcb66d47ddb0c81cfe08de97707"
         },
         {
             "type": "file",
@@ -131,6 +137,12 @@
         },
         {
             "type": "file",
+            "name": "figures/Age_inv_GDP_RotB1k.png",
+            "size": 60599,
+            "hash": "37e41a840fcc02b94c0fdf9ee6bb8f60a74d842689afcbdda566fa381d941063"
+        },
+        {
+            "type": "file",
             "name": "figures/Age_labfopar_RotB1k.png",
             "size": 53948,
             "hash": "1adf04ee76f555fd616f6e94b5e822550bd00e042dd697417d21681f4385fd0e"
@@ -140,12 +152,6 @@
             "name": "figures/Age_lnrCGDebt_RotB1k.png",
             "size": 54601,
             "hash": "957276a79fc524deb43d288cd703c75986d8b377fcc68814a3d43fceddf33272"
-        },
-        {
-            "type": "file",
-            "name": "figures/Age_inv_GDP_RotB1k.png",
-            "size": 60599,
-            "hash": "37e41a840fcc02b94c0fdf9ee6bb8f60a74d842689afcbdda566fa381d941063"
         },
         {
             "type": "file",
@@ -299,15 +305,15 @@
         },
         {
             "type": "file",
-            "name": "figures/Capi_cons_GDP_RotB1k.png",
-            "size": 54802,
-            "hash": "2d1d89b2cb6e7b80f211918b371c88cc05e510003cabe61968f16750cd3b4265"
-        },
-        {
-            "type": "file",
             "name": "figures/Capi_GrossSavings_GDP_RotB1k.png",
             "size": 53343,
             "hash": "917a6a22a4c9c56f6901d77d240f650ca3472334ecbd54cabd01036048b3fb3c"
+        },
+        {
+            "type": "file",
+            "name": "figures/Capi_cons_GDP_RotB1k.png",
+            "size": 54802,
+            "hash": "2d1d89b2cb6e7b80f211918b371c88cc05e510003cabe61968f16750cd3b4265"
         },
         {
             "type": "file",
@@ -377,15 +383,15 @@
         },
         {
             "type": "file",
-            "name": "figures/Capi_lnrGDP_pot_RotB1k.png",
-            "size": 56338,
-            "hash": "b938d75f11868ed0b7043f4af13f6114fd86efa7391be8ed1eeb1ef5b1de221a"
-        },
-        {
-            "type": "file",
             "name": "figures/Capi_lnrGDP_pw_RotB1k.png",
             "size": 55173,
             "hash": "148467051c969d722058e805db4c1c2ae6bb2189f0abe3a98a36866f225bedff"
+        },
+        {
+            "type": "file",
+            "name": "figures/Capi_lnrGDP_pot_RotB1k.png",
+            "size": 56338,
+            "hash": "b938d75f11868ed0b7043f4af13f6114fd86efa7391be8ed1eeb1ef5b1de221a"
         },
         {
             "type": "file",
@@ -425,15 +431,15 @@
         },
         {
             "type": "file",
-            "name": "figures/Capi_lnrtfpna_RotB1k.png",
-            "size": 55029,
-            "hash": "ff738bf89ea491949f931e0e123f869489937d0285380d61b95321ae8d99fd75"
-        },
-        {
-            "type": "file",
             "name": "figures/Capi_lnrpensions_RotB1k.png",
             "size": 51980,
             "hash": "715d8873e9ed4477f25d0253f1df0a109a5f4409562f9e46c560450ed870055b"
+        },
+        {
+            "type": "file",
+            "name": "figures/Capi_lnrtfpna_RotB1k.png",
+            "size": 55029,
+            "hash": "ff738bf89ea491949f931e0e123f869489937d0285380d61b95321ae8d99fd75"
         },
         {
             "type": "file",
@@ -695,15 +701,15 @@
         },
         {
             "type": "file",
-            "name": "figures/Spillover_lnrGDP.png",
-            "size": 112863,
-            "hash": "f8cc20356fd2b084e7566de304bc423e6e382cd5789b1bece1e9dd3f52994fde"
-        },
-        {
-            "type": "file",
             "name": "figures/Spillover_lnrFinv.png",
             "size": 113231,
             "hash": "7eb9e52b20828f70b361e3d1848ac0e07ee8b43c003a35fbb8659a2698cd7bc7"
+        },
+        {
+            "type": "file",
+            "name": "figures/Spillover_lnrGDP.png",
+            "size": 112863,
+            "hash": "f8cc20356fd2b084e7566de304bc423e6e382cd5789b1bece1e9dd3f52994fde"
         },
         {
             "type": "file",
@@ -743,6 +749,12 @@
         },
         {
             "type": "file",
+            "name": "figures/dF_Capi_lnrFinv_SOut.png",
+            "size": 135922,
+            "hash": "3350c711f45046b62f814c3422bcc976c8df4d7cfefb925d2ab041a61791d694"
+        },
+        {
+            "type": "file",
             "name": "figures/dF_Capi_lnrGDP_SOut.png",
             "size": 133801,
             "hash": "41b933f6af9375674695113950a9a3e5f809e3303e5c7a3713027ce13e4246cb"
@@ -752,12 +764,6 @@
             "name": "figures/dF_Capi_lnrGDP_pot_SOut.png",
             "size": 138936,
             "hash": "db36d48ece37cd5554dd1538f6a4d52a237d6bd65df5587f34352acff604bd48"
-        },
-        {
-            "type": "file",
-            "name": "figures/dF_Capi_lnrFinv_SOut.png",
-            "size": 135922,
-            "hash": "3350c711f45046b62f814c3422bcc976c8df4d7cfefb925d2ab041a61791d694"
         },
         {
             "type": "file",
@@ -771,11 +777,11 @@
         },
         {
             "type": "folder",
-            "name": "site_libs/cookie-consent"
+            "name": "site_libs/clipboard"
         },
         {
             "type": "folder",
-            "name": "site_libs/clipboard"
+            "name": "site_libs/cookie-consent"
         },
         {
             "type": "folder",
@@ -801,15 +807,15 @@
         },
         {
             "type": "file",
-            "name": "site_libs/bootstrap/bootstrap-eb59f3e9777795da5006961f778b36ba.min.css",
-            "size": 526701,
-            "hash": "bdadcac77904bd39b018e38e84acdf611fee5aef4b41773f6e92b3fab0714998"
-        },
-        {
-            "type": "file",
             "name": "site_libs/bootstrap/bootstrap-icons.css",
             "size": 99464,
             "hash": "01253947f506e030589e4f33fc7ec7ccdfb9505e2e596dedf16445f12e243c0a"
+        },
+        {
+            "type": "file",
+            "name": "site_libs/bootstrap/bootstrap-eb59f3e9777795da5006961f778b36ba.min.css",
+            "size": 526701,
+            "hash": "bdadcac77904bd39b018e38e84acdf611fee5aef4b41773f6e92b3fab0714998"
         },
         {
             "type": "file",
@@ -825,6 +831,12 @@
         },
         {
             "type": "file",
+            "name": "site_libs/clipboard/clipboard.min.js",
+            "size": 9160,
+            "hash": "e17a1d816e13c0826e0ed7febfabc3277f45571234bde0bf9120829a7169edc9"
+        },
+        {
+            "type": "file",
             "name": "site_libs/cookie-consent/cookie-consent.css",
             "size": 75,
             "hash": "9be199c11f99e906de71b99a9d4e7e113b979007c90125d7c49a593bc7f22e28"
@@ -834,12 +846,6 @@
             "name": "site_libs/cookie-consent/cookie-consent.js",
             "size": 206910,
             "hash": "8705f2ec4440409a916b9e3a76e038446f806d1d3a5c15be1815691280cd3a38"
-        },
-        {
-            "type": "file",
-            "name": "site_libs/clipboard/clipboard.min.js",
-            "size": 9160,
-            "hash": "e17a1d816e13c0826e0ed7febfabc3277f45571234bde0bf9120829a7169edc9"
         },
         {
             "type": "folder",
@@ -889,6 +895,12 @@
         },
         {
             "type": "file",
+            "name": "site_libs/quarto-nav/headroom.min.js",
+            "size": 4570,
+            "hash": "5b80cc4165a661a3f2060d6bdb5ccff591f04c4f8e39a06c12d3c2544587cb17"
+        },
+        {
+            "type": "file",
             "name": "site_libs/quarto-html/tippy.umd.min.js",
             "size": 24033,
             "hash": "41181eeec6d7ba64cb9165f0e95563e34e026bde79e7c13aeec83270429b6fae"
@@ -901,21 +913,15 @@
         },
         {
             "type": "file",
-            "name": "site_libs/quarto-nav/headroom.min.js",
-            "size": 4570,
-            "hash": "5b80cc4165a661a3f2060d6bdb5ccff591f04c4f8e39a06c12d3c2544587cb17"
+            "name": "site_libs/quarto-search/autocomplete.umd.js",
+            "size": 96397,
+            "hash": "cd9db3b7d812139a4679a2566ea8f01b2a80159490a60b9e9e813e81b5e00a05"
         },
         {
             "type": "file",
             "name": "site_libs/quarto-search/fuse.min.js",
             "size": 23539,
             "hash": "c57339c3fa16b1d69d9a6b46749a8139ef8d4fc9bbfe48144ff897aa7d4222ec"
-        },
-        {
-            "type": "file",
-            "name": "site_libs/quarto-search/autocomplete.umd.js",
-            "size": 96397,
-            "hash": "cd9db3b7d812139a4679a2566ea8f01b2a80159490a60b9e9e813e81b5e00a05"
         },
         {
             "type": "file",
@@ -931,6 +937,12 @@
         },
         {
             "type": "file",
+            "name": "site_libs/quarto-contrib/glightbox/glightbox.min.js",
+            "size": 55880,
+            "hash": "03dfe1fbce92a9f17fcd1a1501213bd820d050ab085c338419ab06a3631c9459"
+        },
+        {
+            "type": "file",
             "name": "site_libs/quarto-contrib/glightbox/lightbox.css",
             "size": 640,
             "hash": "6b3fe0e87e89511791431a74df3b4026b4560b17e135440baa8435d0698afd01"
@@ -938,12 +950,6 @@
         {
             "type": "folder",
             "name": "site_libs/quarto-contrib/quarto-project/ofce"
-        },
-        {
-            "type": "file",
-            "name": "site_libs/quarto-contrib/glightbox/glightbox.min.js",
-            "size": 55880,
-            "hash": "03dfe1fbce92a9f17fcd1a1501213bd820d050ab085c338419ab06a3631c9459"
         },
         {
             "type": "file",
