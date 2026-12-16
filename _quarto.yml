@@ -39,7 +39,6 @@ institution: ife
 # categories : classification éditoriale libre ; keywords : mots-clés libres ;
 # jel : codes JEL en majuscules (ex. [E24, E25]).
 categories: [Pensions, Fiscal policy, Labour market]
-region: world
 keywords:
   - Pension reforms
   - retirement age
