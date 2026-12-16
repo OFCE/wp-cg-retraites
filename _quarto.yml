@@ -38,7 +38,8 @@ institution: ife
 # Métadonnées éditoriales (modèle de données v1) : listes, vides si aucune.
 # categories : classification éditoriale libre ; keywords : mots-clés libres ;
 # jel : codes JEL en majuscules (ex. [E24, E25]).
-categories: []
+categories: [Pensions, Fiscal policy, Labour market]
+region: world
 keywords:
   - Pension reforms
   - retirement age
